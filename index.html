@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gautham CK Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+
+<div class="snow"></div>
+
+
+<nav class="navbar">
+    <a href="#" class="logo">Portfolio</a>
+    <ul>
+        <li class="active"><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+
+<section class="home">
+    <div class="home-info">
+        <h1>Gautham CK</h1>
+        <h2>I'm a 2nd Year Engineering Student</h2>
+        <p>Welcome to my portfolio website.<br> Here you can find the details about me,!!</p>
+        <div class="btn-sci">
+            <a href="mailto:gauthamckotian22@gmail.com?subject=Hiring%20Inquiry&body=Hello%20Gautham,%0A%0AI%20would%20like%20to%20hire%20you%20for..." class="btn">
+    Hire Me
+</a>
+
+            <div class="sci">
+                <a href="https://github.com/gauthamck-22"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/gautham-c-kotian-a08aa4388"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://wa.me/918867315301" target="_blank" rel="noopener noreferrer">
+    <i class='bx bxl-whatsapp'></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="home-img">
+        <div class="img-box">
+            <img src="gautham1.jpeg" alt="Gautham CK">
+        </div>
+    </div>
+</section>
+
+
+<script>
+const snowContainer = document.querySelector('.snow');
+
+for (let i = 0; i < 60; i++) {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+
+    snowflake.style.left = Math.random() * 100 + 'vw';
+
+    const size = 5 + Math.random() * 8;
+    snowflake.style.width = size + 'px';
+    snowflake.style.height = size + 'px';
+
+    snowflake.style.animationDuration = (5 + Math.random() * 8) + 's';
+    snowflake.style.opacity = Math.random() * 0.8 + 0.2;
+
+    snowContainer.appendChild(snowflake);
+}
+</script>
+
+</body>
+</html>
